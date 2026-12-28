@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mismatches to fix on OSM Wiki pages: Arabic</title>
+<style>
+body { font-family: sans-serif; margin: 1em auto; max-width: 75em; padding: 0 1em; color: #111; background: #fff; line-height: 1.4; }
+a { color: #0645ad; }
+a:visited { color: #6b2a9e; }
+h1 a, h2 a { color: inherit; text-decoration: none; }
+h1 a:visited, h2 a:visited { color: inherit; }
+h1 a:hover, h2 a:hover { text-decoration: underline; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #888; padding: 0.3em 0.5em; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+th { background: #e4e4e4; }
+code { background: #f0f0f0; color: #111; padding: 0 0.2em; white-space: pre-wrap; overflow-wrap: anywhere; }
+.small { font-size: 0.85em; }
+.red { background: #ffd6d6; }
+.orange { background: #ffe6c4; }
+.yellow { background: #fff7b8; }
+</style>
+</head>
+<body>
+<h1 id="top"><a href="#top">Mismatches to fix on OSM Wiki pages: Arabic</a></h1>
+
+<style>
+h3 { font-size: 1em; margin: 0 0 0.4em 0; }
+h3 a, h3 a:visited { color: inherit; text-decoration: none; }
+h3 a:hover { text-decoration: underline; }
+th { overflow-wrap: normal; }
+td div + div { margin-top: 0.6em; }
+td:first-child:nth-last-child(3) { width: 34%; }
+td:nth-child(3):last-child { width: 20%; }
+th:first-child:nth-last-child(4), td:first-child:nth-last-child(4) { white-space: nowrap; }
+td ul { margin: 0; padding-left: 1.2em; }
+.template { color: #8a1c00; font-weight: bold; }
+</style>
+
+<p>Mismatches with related OSM Wiki pages that have to be fixed on pages in this language: <strong>Arabic</strong>.
+Found: <strong>3 critical</strong> and <strong>2 grave</strong> findings,
+and pages that do not say that their tag is deprecated: <strong>0</strong>.</p>
+<p>6,525 of 6,525 groups of pages were read, and mistakes can be missed while reading, so a page that is not listed is not confirmed as correct:
+see <a href="page_mismatches.html#what-was-and-was-not-checked">what was and was not checked</a>.
+Findings for all languages are in <a href="page_mismatches.html">the full report</a>.</p>
+
+<p class="small">Made from OSM Wiki dump (newest edit in unpacked pages: 2026-12-01 05:51:59 UTC), generated 2026-12-28 12:39.
+Data may be outdated - check the live page before editing.</p>
+<ul>
+<li><a href="#summary-pages-to-fix">Summary: pages to fix</a> - 5</li>
+<li><a href="#critical-page-tells-mappers-to-add-a-different-tag">Critical: page tells mappers to add a different tag</a> - 2</li>
+<li><a href="#critical-page-reverses-or-replaces-the-meaning">Critical: page reverses or replaces the meaning</a> - 1</li>
+<li><a href="#grave-page-recommends-a-deprecated-tag">Grave: page recommends a deprecated tag</a> - 2</li>
+</ul>
+<h2 id="summary-pages-to-fix"><a href="#summary-pages-to-fix">Summary: pages to fix</a></h2>
+<table>
+<tr><th>Severity</th><th>Page to fix</th><th>Problem</th><th>Fix</th></tr>
+<tr><td>critical</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Ar:Tag:genus%3DAcer">Ar:Tag:genus=Acer</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Ar%3ATag%3Agenus%3DAcer&amp;action=edit">edit</a>)</span></div></td><td><a href="#translations-about-maples-give-natural-tree-for-a-row-of-trees">Translations about maples give natural=tree for a row of trees</a></td><td>Replace natural=tree with natural=tree_row in the line about a row of trees.</td></tr>
+<tr><td>critical</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Ar:Key:name">Ar:Key:name</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Ar%3AKey%3Aname&amp;action=edit">edit</a>)</span></div></td><td><a href="#arabic-page-tells-mappers-to-put-the-road-number-in-name">Arabic page tells mappers to put the road number in name</a></td><td>Say that the number goes in ref, and that the name stays in name, or in official_name if people do not use it.</td></tr>
+<tr><td>critical</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Ar:Tag:amenity%3Dtoilets">Ar:Tag:amenity=toilets</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Ar%3ATag%3Aamenity%3Dtoilets&amp;action=edit">edit</a>)</span></div></td><td><a href="#german-japanese-and-arabic-pages-describe-female-yes-and-male-yes-as-toilets-for-one-sex-only">German, Japanese and Arabic pages describe female=yes and male=yes as toilets for one sex only</a></td><td>Write that women or men can use the toilet.</td></tr>
+<tr><td>grave</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Ar:Key:name">Ar:Key:name</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Ar%3AKey%3Aname&amp;action=edit">edit</a>)</span></div></td><td><a href="#arabic-page-lists-the-deprecated-key-unnamed-without-a-warning">Arabic page lists the deprecated key unnamed without a warning</a></td><td>Remove unnamed from the list.</td></tr>
+<tr><td>grave</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Ar:Key:waterway">Ar:Key:waterway</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Ar%3AKey%3Awaterway&amp;action=edit">edit</a>)</span></div></td><td><a href="#arabic-page-of-waterway-recommends-waterway-riverbank-for-the-area-of-a-river">Arabic page of waterway=* recommends waterway=riverbank for the area of a river</a></td><td>Replace waterway=riverbank with natural=water and water=river.</td></tr>
+</table>
+<h2 id="critical-page-tells-mappers-to-add-a-different-tag"><a href="#critical-page-tells-mappers-to-add-a-different-tag">Critical: page tells mappers to add a different tag</a></h2>
+<p>Mapping instructions name another tag than the one that the page is about, mostly left over from copying another page. Whoever follows them adds wrong data.</p>
+<table>
+<tr><th>Problem</th><th>What the pages say</th><th>Fix</th></tr>
+<tr><td><h3 id="translations-about-maples-give-natural-tree-for-a-row-of-trees"><a href="#translations-about-maples-give-natural-tree-for-a-row-of-trees">Translations about maples give natural=tree for a row of trees</a></h3>The list of main tags has natural=tree twice: for a single tree and for a row of trees. The English page has natural=tree_row for a row.</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Ar:Tag:genus%3DAcer">Ar:Tag:genus=Acer</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Ar%3ATag%3Agenus%3DAcer&amp;action=edit">edit</a>)</span><br><code>* <span class="template">{{Key|natural|tree}}</span> - صف من الأشجار</code></div><div><a href="https://wiki.openstreetmap.org/wiki/Tag:genus%3DAcer">Tag:genus=Acer</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Tag%3Agenus%3DAcer&amp;action=edit">edit</a>)</span><br><code>* <span class="template">{{Key|natural|tree_row}}</span> - a row of trees</code></div></td><td>Replace natural=tree with natural=tree_row in the line about a row of trees.</td></tr>
+<tr><td><h3 id="arabic-page-tells-mappers-to-put-the-road-number-in-name"><a href="#arabic-page-tells-mappers-to-put-the-road-number-in-name">Arabic page tells mappers to put the road number in name</a></h3>It says that if a road is officially named after a person, but signs show the street number, the number goes in name and the official name in official_name. A reference number is not a name and belongs in ref.</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Ar:Key:name">Ar:Key:name</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Ar%3AKey%3Aname&amp;action=edit">edit</a>)</span><br><code>لكن المعروض في الطرق والشوارع يكون رقم الشارع فهنا يوضع هذا الرقم في الوسم <span class="template">{{tag|name}}</span></code></div><div><a href="https://wiki.openstreetmap.org/wiki/Key:name">Key:name</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Key%3Aname&amp;action=edit">edit</a>)</span><br><code>is not actually a name, but rather an [[addresses|address]] (such as a house number) or a [[Key:ref|reference number or code]]</code></div><div><a href="https://wiki.openstreetmap.org/wiki/Key:ref">Key:ref</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Key%3Aref&amp;action=edit">edit</a>)</span><br><code>Used for reference numbers or codes. Common for roads</code></div></td><td>Say that the number goes in ref, and that the name stays in name, or in official_name if people do not use it.</td></tr>
+</table>
+<h2 id="critical-page-reverses-or-replaces-the-meaning"><a href="#critical-page-reverses-or-replaces-the-meaning">Critical: page reverses or replaces the meaning</a></h2>
+<p>Direction, definition or recommendation is the opposite of the correct one.</p>
+<table>
+<tr><th>Problem</th><th>What the pages say</th><th>Fix</th></tr>
+<tr><td><h3 id="german-japanese-and-arabic-pages-describe-female-yes-and-male-yes-as-toilets-for-one-sex-only"><a href="#german-japanese-and-arabic-pages-describe-female-yes-and-male-yes-as-toilets-for-one-sex-only">German, Japanese and Arabic pages describe female=yes and male=yes as toilets for one sex only</a></h3>female=yes says that women can use the toilet. A toilet with both tags has rooms for women and men, by the translated rule it would contradict itself.</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Ar:Tag:amenity%3Dtoilets">Ar:Tag:amenity=toilets</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Ar%3ATag%3Aamenity%3Dtoilets&amp;action=edit">edit</a>)</span><br><code><span class="template">{{Tag|female||yes/no}}</span> - للاناث فقط</code></div><div><a href="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dtoilets">Tag:amenity=toilets</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Tag%3Aamenity%3Dtoilets&amp;action=edit">edit</a>)</span><br><code>whether women can use this toilet</code></div></td><td>Write that women or men can use the toilet.</td></tr>
+</table>
+<h2 id="grave-page-recommends-a-deprecated-tag"><a href="#grave-page-recommends-a-deprecated-tag">Grave: page recommends a deprecated tag</a></h2>
+<p>The English page about the tag says that it is deprecated or replaced, while other pages still tell mappers to add it.</p>
+<table>
+<tr><th>Problem</th><th>What the pages say</th><th>Fix</th></tr>
+<tr><td><h3 id="arabic-page-lists-the-deprecated-key-unnamed-without-a-warning"><a href="#arabic-page-lists-the-deprecated-key-unnamed-without-a-warning">Arabic page lists the deprecated key unnamed without a warning</a></h3>The related keys include unnamed as a normal key, next to noname. The key unnamed is deprecated and noname replaces it.</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Ar:Key:name">Ar:Key:name</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Ar%3AKey%3Aname&amp;action=edit">edit</a>)</span><br><code>* <span class="template">{{Key|unnamed}}</span> غير مسمى.</code></div><div><a href="https://wiki.openstreetmap.org/wiki/Key:unnamed">Key:unnamed</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Key%3Aunnamed&amp;action=edit">edit</a>)</span><br><code>|newtext=key:noname</code></div></td><td>Remove unnamed from the list.</td></tr>
+<tr><td><h3 id="arabic-page-of-waterway-recommends-waterway-riverbank-for-the-area-of-a-river"><a href="#arabic-page-of-waterway-recommends-waterway-riverbank-for-the-area-of-a-river">Arabic page of waterway=* recommends waterway=riverbank for the area of a river</a></h3>waterway=riverbank is deprecated. The area of a river is natural=water with water=river.</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Ar:Key:waterway">Ar:Key:waterway</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Ar%3AKey%3Awaterway&amp;action=edit">edit</a>)</span><br><code><span class="template">{{Tag|waterway|riverbank}}</span></code></div></td><td>Replace waterway=riverbank with natural=water and water=river.</td></tr>
+</table>
+</body>
+</html>

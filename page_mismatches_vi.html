@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mismatches to fix on OSM Wiki pages: Vietnamese</title>
+<style>
+body { font-family: sans-serif; margin: 1em auto; max-width: 75em; padding: 0 1em; color: #111; background: #fff; line-height: 1.4; }
+a { color: #0645ad; }
+a:visited { color: #6b2a9e; }
+h1 a, h2 a { color: inherit; text-decoration: none; }
+h1 a:visited, h2 a:visited { color: inherit; }
+h1 a:hover, h2 a:hover { text-decoration: underline; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #888; padding: 0.3em 0.5em; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+th { background: #e4e4e4; }
+code { background: #f0f0f0; color: #111; padding: 0 0.2em; white-space: pre-wrap; overflow-wrap: anywhere; }
+.small { font-size: 0.85em; }
+.red { background: #ffd6d6; }
+.orange { background: #ffe6c4; }
+.yellow { background: #fff7b8; }
+</style>
+</head>
+<body>
+<h1 id="top"><a href="#top">Mismatches to fix on OSM Wiki pages: Vietnamese</a></h1>
+
+<style>
+h3 { font-size: 1em; margin: 0 0 0.4em 0; }
+h3 a, h3 a:visited { color: inherit; text-decoration: none; }
+h3 a:hover { text-decoration: underline; }
+th { overflow-wrap: normal; }
+td div + div { margin-top: 0.6em; }
+td:first-child:nth-last-child(3) { width: 34%; }
+td:nth-child(3):last-child { width: 20%; }
+th:first-child:nth-last-child(4), td:first-child:nth-last-child(4) { white-space: nowrap; }
+td ul { margin: 0; padding-left: 1.2em; }
+.template { color: #8a1c00; font-weight: bold; }
+</style>
+
+<p>Mismatches with related OSM Wiki pages that have to be fixed on pages in this language: <strong>Vietnamese</strong>.
+Found: <strong>4 critical</strong> and <strong>1 grave</strong> findings,
+and pages that do not say that their tag is deprecated: <strong>0</strong>.</p>
+<p>6,525 of 6,525 groups of pages were read, and mistakes can be missed while reading, so a page that is not listed is not confirmed as correct:
+see <a href="page_mismatches.html#what-was-and-was-not-checked">what was and was not checked</a>.
+Findings for all languages are in <a href="page_mismatches.html">the full report</a>.</p>
+
+<p class="small">Made from OSM Wiki dump (newest edit in unpacked pages: 2026-12-01 05:51:59 UTC), generated 2026-12-28 12:39.
+Data may be outdated - check the live page before editing.</p>
+<ul>
+<li><a href="#summary-pages-to-fix">Summary: pages to fix</a> - 5</li>
+<li><a href="#critical-page-tells-mappers-to-add-a-different-tag">Critical: page tells mappers to add a different tag</a> - 1</li>
+<li><a href="#critical-page-reverses-or-replaces-the-meaning">Critical: page reverses or replaces the meaning</a> - 3</li>
+<li><a href="#grave-page-recommends-a-deprecated-tag">Grave: page recommends a deprecated tag</a> - 1</li>
+</ul>
+<h2 id="summary-pages-to-fix"><a href="#summary-pages-to-fix">Summary: pages to fix</a></h2>
+<table>
+<tr><th>Severity</th><th>Page to fix</th><th>Problem</th><th>Fix</th></tr>
+<tr><td>critical</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Vi:Tag:genus%3DAcer">Vi:Tag:genus=Acer</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Vi%3ATag%3Agenus%3DAcer&amp;action=edit">edit</a>)</span></div></td><td><a href="#translations-about-maples-give-natural-tree-for-a-row-of-trees">Translations about maples give natural=tree for a row of trees</a></td><td>Replace natural=tree with natural=tree_row in the line about a row of trees.</td></tr>
+<tr><td>critical</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Vi:Key:highway">Vi:Key:highway</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Vi%3AKey%3Ahighway&amp;action=edit">edit</a>)</span></div></td><td><a href="#vietnamese-page-gives-wrong-meanings-for-trunk-tertiary-and-residential">Vietnamese page gives wrong meanings for trunk, tertiary and residential</a></td><td>Take the definitions from the Vietnamese pages of these tags.</td></tr>
+<tr><td>critical</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Vi:Tag:highway%3Dunclassified">Vi:Tag:highway=unclassified</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Vi%3ATag%3Ahighway%3Dunclassified&amp;action=edit">edit</a>)</span></div></td><td><a href="#vietnamese-page-uses-highway-unclassified-for-roads-that-have-no-classification">Vietnamese page uses highway=unclassified for roads that have no classification</a></td><td>Say that the tag is for minor public roads less important than highway=tertiary, that roads of unknown class are highway=road, and give a road open to cars as the example.</td></tr>
+<tr><td>critical</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Vi:Key:addr:*">Vi:Key:addr:*</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Vi%3AKey%3Aaddr%3A%2A&amp;action=edit">edit</a>)</span></div></td><td><a href="#vietnamese-page-explains-addr-unit-as-a-room-reached-through-another-room">Vietnamese page explains addr:unit=* as a room reached through another room</a></td><td>Write that some flats can be reached only through a certain unit or staircase.</td></tr>
+<tr><td>grave</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Vi:Tag:religion%3Dshinto">Vi:Tag:religion=shinto</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Vi%3ATag%3Areligion%3Dshinto&amp;action=edit">edit</a>)</span></div></td><td><a href="#ten-translations-still-recommend-man_made-torii">Ten translations still recommend man_made=torii</a></td><td>Replace it with {{Tag|man_made|ceremonial_gate}} + {{Tag|ceremonial_gate|torii}}.</td></tr>
+</table>
+<h2 id="critical-page-tells-mappers-to-add-a-different-tag"><a href="#critical-page-tells-mappers-to-add-a-different-tag">Critical: page tells mappers to add a different tag</a></h2>
+<p>Mapping instructions name another tag than the one that the page is about, mostly left over from copying another page. Whoever follows them adds wrong data.</p>
+<table>
+<tr><th>Problem</th><th>What the pages say</th><th>Fix</th></tr>
+<tr><td><h3 id="translations-about-maples-give-natural-tree-for-a-row-of-trees"><a href="#translations-about-maples-give-natural-tree-for-a-row-of-trees">Translations about maples give natural=tree for a row of trees</a></h3>The list of main tags has natural=tree twice: for a single tree and for a row of trees. The English page has natural=tree_row for a row.</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Vi:Tag:genus%3DAcer">Vi:Tag:genus=Acer</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Vi%3ATag%3Agenus%3DAcer&amp;action=edit">edit</a>)</span><br><code>* <span class="template">{{Key|natural|tree}}</span> - hàng cây</code></div><div><a href="https://wiki.openstreetmap.org/wiki/Tag:genus%3DAcer">Tag:genus=Acer</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Tag%3Agenus%3DAcer&amp;action=edit">edit</a>)</span><br><code>* <span class="template">{{Key|natural|tree_row}}</span> - a row of trees</code></div></td><td>Replace natural=tree with natural=tree_row in the line about a row of trees.</td></tr>
+</table>
+<h2 id="critical-page-reverses-or-replaces-the-meaning"><a href="#critical-page-reverses-or-replaces-the-meaning">Critical: page reverses or replaces the meaning</a></h2>
+<p>Direction, definition or recommendation is the opposite of the correct one.</p>
+<table>
+<tr><th>Problem</th><th>What the pages say</th><th>Fix</th></tr>
+<tr><td><h3 id="vietnamese-page-gives-wrong-meanings-for-trunk-tertiary-and-residential"><a href="#vietnamese-page-gives-wrong-meanings-for-trunk-tertiary-and-residential">Vietnamese page gives wrong meanings for trunk, tertiary and residential</a></h3>It defines trunk as a road with 4 lanes or more, tertiary as streets with housing, and residential as a wide alley. Trunk depends on importance, not on lanes, tertiary links settlements or local centres, and residential is for roads in residential areas. The Vietnamese page of residential says that it is not for alleys.</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Vi:Key:highway">Vi:Key:highway</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Vi%3AKey%3Ahighway&amp;action=edit">edit</a>)</span><br><code>Đường lớn có từ 4 làn xe trở lên</code></div><div><a href="https://wiki.openstreetmap.org/wiki/Vi:Key:highway">Vi:Key:highway</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Vi%3AKey%3Ahighway&amp;action=edit">edit</a>)</span><br><code>Các phố dân cư</code></div><div><a href="https://wiki.openstreetmap.org/wiki/Vi:Key:highway">Vi:Key:highway</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Vi%3AKey%3Ahighway&amp;action=edit">edit</a>)</span><br><code>Ngõ rộng</code></div><div><a href="https://wiki.openstreetmap.org/wiki/Vi:Tag:highway%3Dresidential">Vi:Tag:highway=residential</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Vi%3ATag%3Ahighway%3Dresidential&amp;action=edit">edit</a>)</span><br><code>Đường trong khu dân cư (không phải ngõ, ngách)</code></div><div><a href="https://wiki.openstreetmap.org/wiki/Tag:highway%3Dtrunk">Tag:highway=trunk</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Tag%3Ahighway%3Dtrunk&amp;action=edit">edit</a>)</span><br><code>An important road that is not a motorway.</code></div><div><a href="https://wiki.openstreetmap.org/wiki/Tag:highway%3Dtertiary">Tag:highway=tertiary</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Tag%3Ahighway%3Dtertiary&amp;action=edit">edit</a>)</span><br><code>A road linking small settlements, or the local centres of a large town or city.</code></div><div><a href="https://wiki.openstreetmap.org/wiki/Tag:highway%3Dresidential">Tag:highway=residential</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Tag%3Ahighway%3Dresidential&amp;action=edit">edit</a>)</span><br><code>Road in a residential area</code></div></td><td>Take the definitions from the Vietnamese pages of these tags.</td></tr>
+<tr><td><h3 id="vietnamese-page-uses-highway-unclassified-for-roads-that-have-no-classification"><a href="#vietnamese-page-uses-highway-unclassified-for-roads-that-have-no-classification">Vietnamese page uses highway=unclassified for roads that have no classification</a></h3>The page says the tag is for roads that are not classified, usually nameless roads without any sign, name or number. The English page warns against exactly this. The tag is a class of its own, for minor public roads below tertiary. The only example given is the motorcycle deck of a bridge, while the tag is for roads usable by motor cars.</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Tag:highway%3Dunclassified">Tag:highway=unclassified</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Tag%3Ahighway%3Dunclassified&amp;action=edit">edit</a>)</span><br><code>&#x27;&#x27;&#x27;Do not&#x27;&#x27;&#x27; use this tag just because you don&#x27;t know what road type it is.</code></div><div><a href="https://wiki.openstreetmap.org/wiki/Tag:highway%3Dunclassified">Tag:highway=unclassified</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Tag%3Ahighway%3Dunclassified&amp;action=edit">edit</a>)</span><br><code>Unclassified roads are public roads usable by motor cars that are less important than <span class="template">{{TagValue|highway|tertiary}}</span> roads.</code></div><div><a href="https://wiki.openstreetmap.org/wiki/Vi:Tag:highway%3Dunclassified">Vi:Tag:highway=unclassified</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Vi%3ATag%3Ahighway%3Dunclassified&amp;action=edit">edit</a>)</span><br><code>được dùng cho những con đường không được phân loại. Chúng thường là đường vô danh</code></div><div><a href="https://wiki.openstreetmap.org/wiki/Vi:Tag:highway%3Dunclassified">Vi:Tag:highway=unclassified</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Vi%3ATag%3Ahighway%3Dunclassified&amp;action=edit">edit</a>)</span><br><code>ví dụ tầng xe máy cầu Thăng Long</code></div></td><td>Say that the tag is for minor public roads less important than highway=tertiary, that roads of unknown class are highway=road, and give a road open to cars as the example.</td></tr>
+<tr><td><h3 id="vietnamese-page-explains-addr-unit-as-a-room-reached-through-another-room"><a href="#vietnamese-page-explains-addr-unit-as-a-room-reached-through-another-room">Vietnamese page explains addr:unit=* as a room reached through another room</a></h3>The unit is a part of the building, such as a wing, a staircase, a flat or an office.</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Vi:Key:addr:*">Vi:Key:addr:*</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Vi%3AKey%3Aaddr%3A%2A&amp;action=edit">edit</a>)</span><br><code>chỉ có thể tới một phòng nào đó qua một phòng khác</code></div><div><a href="https://wiki.openstreetmap.org/wiki/Key:addr:*">Key:addr:*</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Key%3Aaddr%3A%2A&amp;action=edit">edit</a>)</span><br><code>It can be a building, staircase, wing, suite, flat or room</code></div></td><td>Write that some flats can be reached only through a certain unit or staircase.</td></tr>
+</table>
+<h2 id="grave-page-recommends-a-deprecated-tag"><a href="#grave-page-recommends-a-deprecated-tag">Grave: page recommends a deprecated tag</a></h2>
+<p>The English page about the tag says that it is deprecated or replaced, while other pages still tell mappers to add it.</p>
+<table>
+<tr><th>Problem</th><th>What the pages say</th><th>Fix</th></tr>
+<tr><td><h3 id="ten-translations-still-recommend-man_made-torii"><a href="#ten-translations-still-recommend-man_made-torii">Ten translations still recommend man_made=torii</a></h3>It was deprecated when man_made=ceremonial_gate was approved in August 2025. Only the English and Japanese pages have the new tagging.</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Vi:Tag:religion%3Dshinto">Vi:Tag:religion=shinto</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Vi%3ATag%3Areligion%3Dshinto&amp;action=edit">edit</a>)</span><br><code><span class="template">{{Tag|man_made|torii}}</span></code></div><div><a href="https://wiki.openstreetmap.org/wiki/Tag:religion%3Dshinto">Tag:religion=shinto</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Tag%3Areligion%3Dshinto&amp;action=edit">edit</a>)</span><br><code>* <span class="template">{{Tag|man_made|ceremonial_gate}}</span> + <span class="template">{{Tag|ceremonial_gate|torii}}</span></code></div><div><a href="https://wiki.openstreetmap.org/wiki/Tag:religion%3Dshinto">Tag:religion=shinto</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Tag%3Areligion%3Dshinto&amp;action=edit">edit</a>)</span><br><code>formerly <span class="template">{{Tag|man_made|torii}}</span></code></div></td><td>Replace it with {{Tag|man_made|ceremonial_gate}} + {{Tag|ceremonial_gate|torii}}.</td></tr>
+</table>
+</body>
+</html>

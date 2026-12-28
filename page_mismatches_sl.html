@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mismatches to fix on OSM Wiki pages: Slovenian</title>
+<style>
+body { font-family: sans-serif; margin: 1em auto; max-width: 75em; padding: 0 1em; color: #111; background: #fff; line-height: 1.4; }
+a { color: #0645ad; }
+a:visited { color: #6b2a9e; }
+h1 a, h2 a { color: inherit; text-decoration: none; }
+h1 a:visited, h2 a:visited { color: inherit; }
+h1 a:hover, h2 a:hover { text-decoration: underline; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #888; padding: 0.3em 0.5em; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+th { background: #e4e4e4; }
+code { background: #f0f0f0; color: #111; padding: 0 0.2em; white-space: pre-wrap; overflow-wrap: anywhere; }
+.small { font-size: 0.85em; }
+.red { background: #ffd6d6; }
+.orange { background: #ffe6c4; }
+.yellow { background: #fff7b8; }
+</style>
+</head>
+<body>
+<h1 id="top"><a href="#top">Mismatches to fix on OSM Wiki pages: Slovenian</a></h1>
+
+<style>
+h3 { font-size: 1em; margin: 0 0 0.4em 0; }
+h3 a, h3 a:visited { color: inherit; text-decoration: none; }
+h3 a:hover { text-decoration: underline; }
+th { overflow-wrap: normal; }
+td div + div { margin-top: 0.6em; }
+td:first-child:nth-last-child(3) { width: 34%; }
+td:nth-child(3):last-child { width: 20%; }
+th:first-child:nth-last-child(4), td:first-child:nth-last-child(4) { white-space: nowrap; }
+td ul { margin: 0; padding-left: 1.2em; }
+.template { color: #8a1c00; font-weight: bold; }
+</style>
+
+<p>Mismatches with related OSM Wiki pages that have to be fixed on pages in this language: <strong>Slovenian</strong>.
+Found: <strong>1 critical</strong> and <strong>0 grave</strong> findings,
+and pages that do not say that their tag is deprecated: <strong>0</strong>.</p>
+<p>6,525 of 6,525 groups of pages were read, and mistakes can be missed while reading, so a page that is not listed is not confirmed as correct:
+see <a href="page_mismatches.html#what-was-and-was-not-checked">what was and was not checked</a>.
+Findings for all languages are in <a href="page_mismatches.html">the full report</a>.</p>
+
+<p class="small">Made from OSM Wiki dump (newest edit in unpacked pages: 2026-12-01 05:51:59 UTC), generated 2026-12-28 12:39.
+Data may be outdated - check the live page before editing.</p>
+<ul>
+<li><a href="#summary-pages-to-fix">Summary: pages to fix</a> - 1</li>
+<li><a href="#critical-page-reverses-or-replaces-the-meaning">Critical: page reverses or replaces the meaning</a> - 1</li>
+</ul>
+<h2 id="summary-pages-to-fix"><a href="#summary-pages-to-fix">Summary: pages to fix</a></h2>
+<table>
+<tr><th>Severity</th><th>Page to fix</th><th>Problem</th><th>Fix</th></tr>
+<tr><td>critical</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Sl:Tag:genus%3DQuercus">Sl:Tag:genus=Quercus</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Sl%3ATag%3Agenus%3DQuercus&amp;action=edit">edit</a>)</span></div></td><td><a href="#ukrainian-and-slovenian-pages-use-leaf_cycle-deciduous-for-broadleaved-plants">Ukrainian and Slovenian pages use leaf_cycle=deciduous for broadleaved plants</a></td><td>Say листопадних in Ukrainian and listopadno in Slovenian.</td></tr>
+</table>
+<h2 id="critical-page-reverses-or-replaces-the-meaning"><a href="#critical-page-reverses-or-replaces-the-meaning">Critical: page reverses or replaces the meaning</a></h2>
+<p>Direction, definition or recommendation is the opposite of the correct one.</p>
+<table>
+<tr><th>Problem</th><th>What the pages say</th><th>Fix</th></tr>
+<tr><td><h3 id="ukrainian-and-slovenian-pages-use-leaf_cycle-deciduous-for-broadleaved-plants"><a href="#ukrainian-and-slovenian-pages-use-leaf_cycle-deciduous-for-broadleaved-plants">Ukrainian and Slovenian pages use leaf_cycle=deciduous for broadleaved plants</a></h3>leaf_cycle=deciduous is about shedding leaves in a season. Both pages describe it with the word for broadleaved (листяних, listnato), which is leaf_type=broadleaved. Evergreen oaks are broadleaved too, so readers would tag them as deciduous.</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Sl:Tag:genus%3DQuercus">Sl:Tag:genus=Quercus</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Sl%3ATag%3Agenus%3DQuercus&amp;action=edit">edit</a>)</span><br><code><span class="template">{{Tag|leaf_cycle|deciduous}}</span> za listnato listje</code></div><div><a href="https://wiki.openstreetmap.org/wiki/Tag:genus%3DQuercus">Tag:genus=Quercus</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Tag%3Agenus%3DQuercus&amp;action=edit">edit</a>)</span><br><code><span class="template">{{Tag|leaf_cycle|deciduous}}</span> for deciduous foliage</code></div></td><td>Say листопадних in Ukrainian and listopadno in Slovenian.</td></tr>
+</table>
+</body>
+</html>

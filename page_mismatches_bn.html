@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mismatches to fix on OSM Wiki pages: Bengali</title>
+<style>
+body { font-family: sans-serif; margin: 1em auto; max-width: 75em; padding: 0 1em; color: #111; background: #fff; line-height: 1.4; }
+a { color: #0645ad; }
+a:visited { color: #6b2a9e; }
+h1 a, h2 a { color: inherit; text-decoration: none; }
+h1 a:visited, h2 a:visited { color: inherit; }
+h1 a:hover, h2 a:hover { text-decoration: underline; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #888; padding: 0.3em 0.5em; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+th { background: #e4e4e4; }
+code { background: #f0f0f0; color: #111; padding: 0 0.2em; white-space: pre-wrap; overflow-wrap: anywhere; }
+.small { font-size: 0.85em; }
+.red { background: #ffd6d6; }
+.orange { background: #ffe6c4; }
+.yellow { background: #fff7b8; }
+</style>
+</head>
+<body>
+<h1 id="top"><a href="#top">Mismatches to fix on OSM Wiki pages: Bengali</a></h1>
+
+<style>
+h3 { font-size: 1em; margin: 0 0 0.4em 0; }
+h3 a, h3 a:visited { color: inherit; text-decoration: none; }
+h3 a:hover { text-decoration: underline; }
+th { overflow-wrap: normal; }
+td div + div { margin-top: 0.6em; }
+td:first-child:nth-last-child(3) { width: 34%; }
+td:nth-child(3):last-child { width: 20%; }
+th:first-child:nth-last-child(4), td:first-child:nth-last-child(4) { white-space: nowrap; }
+td ul { margin: 0; padding-left: 1.2em; }
+.template { color: #8a1c00; font-weight: bold; }
+</style>
+
+<p>Mismatches with related OSM Wiki pages that have to be fixed on pages in this language: <strong>Bengali</strong>.
+Found: <strong>1 critical</strong> and <strong>0 grave</strong> findings,
+and pages that do not say that their tag is deprecated: <strong>0</strong>.</p>
+<p>6,525 of 6,525 groups of pages were read, and mistakes can be missed while reading, so a page that is not listed is not confirmed as correct:
+see <a href="page_mismatches.html#what-was-and-was-not-checked">what was and was not checked</a>.
+Findings for all languages are in <a href="page_mismatches.html">the full report</a>.</p>
+
+<p class="small">Made from OSM Wiki dump (newest edit in unpacked pages: 2026-12-01 05:51:59 UTC), generated 2026-12-28 12:39.
+Data may be outdated - check the live page before editing.</p>
+<ul>
+<li><a href="#summary-pages-to-fix">Summary: pages to fix</a> - 1</li>
+<li><a href="#critical-page-tells-mappers-to-add-a-different-tag">Critical: page tells mappers to add a different tag</a> - 1</li>
+</ul>
+<h2 id="summary-pages-to-fix"><a href="#summary-pages-to-fix">Summary: pages to fix</a></h2>
+<table>
+<tr><th>Severity</th><th>Page to fix</th><th>Problem</th><th>Fix</th></tr>
+<tr><td>critical</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Bn:Tag:genus%3DAcer">Bn:Tag:genus=Acer</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Bn%3ATag%3Agenus%3DAcer&amp;action=edit">edit</a>)</span></div></td><td><a href="#translations-about-maples-give-natural-tree-for-a-row-of-trees">Translations about maples give natural=tree for a row of trees</a></td><td>Replace natural=tree with natural=tree_row in the line about a row of trees.</td></tr>
+</table>
+<h2 id="critical-page-tells-mappers-to-add-a-different-tag"><a href="#critical-page-tells-mappers-to-add-a-different-tag">Critical: page tells mappers to add a different tag</a></h2>
+<p>Mapping instructions name another tag than the one that the page is about, mostly left over from copying another page. Whoever follows them adds wrong data.</p>
+<table>
+<tr><th>Problem</th><th>What the pages say</th><th>Fix</th></tr>
+<tr><td><h3 id="translations-about-maples-give-natural-tree-for-a-row-of-trees"><a href="#translations-about-maples-give-natural-tree-for-a-row-of-trees">Translations about maples give natural=tree for a row of trees</a></h3>The list of main tags has natural=tree twice: for a single tree and for a row of trees. The English page has natural=tree_row for a row.</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Bn:Tag:genus%3DAcer">Bn:Tag:genus=Acer</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Bn%3ATag%3Agenus%3DAcer&amp;action=edit">edit</a>)</span><br><code>* <span class="template">{{Key|natural|tree}}</span> - গাছের সারি</code></div><div><a href="https://wiki.openstreetmap.org/wiki/Tag:genus%3DAcer">Tag:genus=Acer</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Tag%3Agenus%3DAcer&amp;action=edit">edit</a>)</span><br><code>* <span class="template">{{Key|natural|tree_row}}</span> - a row of trees</code></div></td><td>Replace natural=tree with natural=tree_row in the line about a row of trees.</td></tr>
+</table>
+</body>
+</html>

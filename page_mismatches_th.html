@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mismatches to fix on OSM Wiki pages: Thai</title>
+<style>
+body { font-family: sans-serif; margin: 1em auto; max-width: 75em; padding: 0 1em; color: #111; background: #fff; line-height: 1.4; }
+a { color: #0645ad; }
+a:visited { color: #6b2a9e; }
+h1 a, h2 a { color: inherit; text-decoration: none; }
+h1 a:visited, h2 a:visited { color: inherit; }
+h1 a:hover, h2 a:hover { text-decoration: underline; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #888; padding: 0.3em 0.5em; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+th { background: #e4e4e4; }
+code { background: #f0f0f0; color: #111; padding: 0 0.2em; white-space: pre-wrap; overflow-wrap: anywhere; }
+.small { font-size: 0.85em; }
+.red { background: #ffd6d6; }
+.orange { background: #ffe6c4; }
+.yellow { background: #fff7b8; }
+</style>
+</head>
+<body>
+<h1 id="top"><a href="#top">Mismatches to fix on OSM Wiki pages: Thai</a></h1>
+
+<style>
+h3 { font-size: 1em; margin: 0 0 0.4em 0; }
+h3 a, h3 a:visited { color: inherit; text-decoration: none; }
+h3 a:hover { text-decoration: underline; }
+th { overflow-wrap: normal; }
+td div + div { margin-top: 0.6em; }
+td:first-child:nth-last-child(3) { width: 34%; }
+td:nth-child(3):last-child { width: 20%; }
+th:first-child:nth-last-child(4), td:first-child:nth-last-child(4) { white-space: nowrap; }
+td ul { margin: 0; padding-left: 1.2em; }
+.template { color: #8a1c00; font-weight: bold; }
+</style>
+
+<p>Mismatches with related OSM Wiki pages that have to be fixed on pages in this language: <strong>Thai</strong>.
+Found: <strong>1 critical</strong> and <strong>4 grave</strong> findings,
+and pages that do not say that their tag is deprecated: <strong>0</strong>.</p>
+<p>6,525 of 6,525 groups of pages were read, and mistakes can be missed while reading, so a page that is not listed is not confirmed as correct:
+see <a href="page_mismatches.html#what-was-and-was-not-checked">what was and was not checked</a>.
+Findings for all languages are in <a href="page_mismatches.html">the full report</a>.</p>
+
+<p class="small">Made from OSM Wiki dump (newest edit in unpacked pages: 2026-12-01 05:51:59 UTC), generated 2026-12-28 12:39.
+Data may be outdated - check the live page before editing.</p>
+<ul>
+<li><a href="#summary-pages-to-fix">Summary: pages to fix</a> - 5</li>
+<li><a href="#critical-page-reverses-or-replaces-the-meaning">Critical: page reverses or replaces the meaning</a> - 1</li>
+<li><a href="#grave-pages-contradict-each-other">Grave: pages contradict each other</a> - 3</li>
+<li><a href="#grave-page-recommends-a-deprecated-tag">Grave: page recommends a deprecated tag</a> - 1</li>
+</ul>
+<h2 id="summary-pages-to-fix"><a href="#summary-pages-to-fix">Summary: pages to fix</a></h2>
+<table>
+<tr><th>Severity</th><th>Page to fix</th><th>Problem</th><th>Fix</th></tr>
+<tr><td>critical</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Th:Tag:natural%3Dwood">Th:Tag:natural=wood</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Th%3ATag%3Anatural%3Dwood&amp;action=edit">edit</a>)</span></div></td><td><a href="#thai-page-names-palms-as-needleleaved-trees">Thai page names palms as needleleaved trees</a></td><td>Remove the palm (ต้นปาล์ม) from the needleleaved row.</td></tr>
+<tr><td>grave</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Th:Tag:highway%3Dtertiary">Th:Tag:highway=tertiary</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Th%3ATag%3Ahighway%3Dtertiary&amp;action=edit">edit</a>)</span></div></td><td><a href="#thai-page-compares-roads-by-the-number-of-traffic-lights">Thai page compares roads by the number of traffic lights</a></td><td>Change ปริมาณของไฟจราจร to ปริมาณการจราจร.</td></tr>
+<tr><td>grave</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Th:Tag:religion%3Dshinto">Th:Tag:religion=shinto</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Th%3ATag%3Areligion%3Dshinto&amp;action=edit">edit</a>)</span></div></td><td><a href="#ten-translations-still-recommend-man_made-torii">Ten translations still recommend man_made=torii</a></td><td>Replace it with {{Tag|man_made|ceremonial_gate}} + {{Tag|ceremonial_gate|torii}}.</td></tr>
+<tr><td>grave</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Th:Tag:landuse%3Dflowerbed">Th:Tag:landuse=flowerbed</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Th%3ATag%3Alanduse%3Dflowerbed&amp;action=edit">edit</a>)</span></div></td><td><a href="#pages-disagree-whether-man_made-flowerbed-differs-from-landuse-flowerbed">Pages disagree whether man_made=flowerbed differs from landuse=flowerbed</a></td><td>Say that the meaning is the same and that landuse=flowerbed is the common tag.</td></tr>
+<tr><td>grave</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Th:Tag:shop%3Dgold_buyer">Th:Tag:shop=gold buyer</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Th%3ATag%3Ashop%3Dgold_buyer&amp;action=edit">edit</a>)</span></div></td><td><a href="#french-japanese-and-thai-pages-limit-shop-gold_buyer-to-gold-only">French, Japanese and Thai pages limit shop=gold_buyer to gold only</a></td><td>Mention other precious metals, jewelry and coins.</td></tr>
+</table>
+<h2 id="critical-page-reverses-or-replaces-the-meaning"><a href="#critical-page-reverses-or-replaces-the-meaning">Critical: page reverses or replaces the meaning</a></h2>
+<p>Direction, definition or recommendation is the opposite of the correct one.</p>
+<table>
+<tr><th>Problem</th><th>What the pages say</th><th>Fix</th></tr>
+<tr><td><h3 id="thai-page-names-palms-as-needleleaved-trees"><a href="#thai-page-names-palms-as-needleleaved-trees">Thai page names palms as needleleaved trees</a></h3>The Thai table explains needleleaved trees with pine and palm as examples. Palms have broad leaves.</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Th:Tag:natural%3Dwood">Th:Tag:natural=wood</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Th%3ATag%3Anatural%3Dwood&amp;action=edit">edit</a>)</span><br><code>ต้นไม้ใบแหลม (เช่น ต้นสน ต้นปาล์ม)</code></div><div><a href="https://wiki.openstreetmap.org/wiki/Key:leaf_type">Key:leaf type</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Key%3Aleaf_type&amp;action=edit">edit</a>)</span><br><code>is botanically incorrect as palms have broad leaves</code></div></td><td>Remove the palm (ต้นปาล์ม) from the needleleaved row.</td></tr>
+</table>
+<h2 id="grave-pages-contradict-each-other"><a href="#grave-pages-contradict-each-other">Grave: pages contradict each other</a></h2>
+<p>Mappers reading different languages will tag the same thing differently, or misread existing data.</p>
+<table>
+<tr><th>Problem</th><th>What the pages say</th><th>Fix</th></tr>
+<tr><td><h3 id="thai-page-compares-roads-by-the-number-of-traffic-lights"><a href="#thai-page-compares-roads-by-the-number-of-traffic-lights">Thai page compares roads by the number of traffic lights</a></h3>Traffic is translated as ปริมาณของไฟจราจร, the quantity of traffic lights, in the list of things that show whether a local road is as important as a tertiary road. The amount of traffic is meant.</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Tag:highway%3Dtertiary">Tag:highway=tertiary</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Tag%3Ahighway%3Dtertiary&amp;action=edit">edit</a>)</span><br><code>Use only for roads with low to moderate traffic.</code></div><div><a href="https://wiki.openstreetmap.org/wiki/Th:Tag:highway%3Dtertiary">Th:Tag:highway=tertiary</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Th%3ATag%3Ahighway%3Dtertiary&amp;action=edit">edit</a>)</span><br><code>ปริมาณของไฟจราจร</code></div></td><td>Change ปริมาณของไฟจราจร to ปริมาณการจราจร.</td></tr>
+<tr><td><h3 id="pages-disagree-whether-man_made-flowerbed-differs-from-landuse-flowerbed"><a href="#pages-disagree-whether-man_made-flowerbed-differs-from-landuse-flowerbed">Pages disagree whether man_made=flowerbed differs from landuse=flowerbed</a></h3>The English pages say that both tags have the same meaning. The Greek, French, Russian and Thai pages say that man_made=flowerbed is for individual flowerbeds, as opposed to land used for them. The infobox of the page about man_made=flowerbed still says so too, against its own text.</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Th:Tag:landuse%3Dflowerbed">Th:Tag:landuse=flowerbed</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Th%3ATag%3Alanduse%3Dflowerbed&amp;action=edit">edit</a>)</span><br><code>แท็กสำหรับทำแผนที่แปลงดอกไม้แต่ละแปลง</code></div><div><a href="https://wiki.openstreetmap.org/wiki/Tag:landuse%3Dflowerbed">Tag:landuse=flowerbed</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Tag%3Alanduse%3Dflowerbed&amp;action=edit">edit</a>)</span><br><code>* <span class="template">{{Tag|man_made|flowerbed}}</span> rarely used tag with the same meaning</code></div></td><td>Say that the meaning is the same and that landuse=flowerbed is the common tag.</td></tr>
+<tr><td><h3 id="french-japanese-and-thai-pages-limit-shop-gold_buyer-to-gold-only"><a href="#french-japanese-and-thai-pages-limit-shop-gold_buyer-to-gold-only">French, Japanese and Thai pages limit shop=gold_buyer to gold only</a></h3>English says that these shops often buy other precious metals, jewelry, coins or valuables too. The French, Japanese and Thai pages say that they buy only gold.</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Th:Tag:shop%3Dgold_buyer">Th:Tag:shop=gold buyer</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Th%3ATag%3Ashop%3Dgold_buyer&amp;action=edit">edit</a>)</span><br><code>อาจขายทองคำโดยเฉพาะ</code></div><div><a href="https://wiki.openstreetmap.org/wiki/Tag:shop%3Dgold_buyer">Tag:shop=gold buyer</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Tag%3Ashop%3Dgold_buyer&amp;action=edit">edit</a>)</span><br><code>and often other precious metals, jewelry, coins, or valuables</code></div></td><td>Mention other precious metals, jewelry and coins.</td></tr>
+</table>
+<h2 id="grave-page-recommends-a-deprecated-tag"><a href="#grave-page-recommends-a-deprecated-tag">Grave: page recommends a deprecated tag</a></h2>
+<p>The English page about the tag says that it is deprecated or replaced, while other pages still tell mappers to add it.</p>
+<table>
+<tr><th>Problem</th><th>What the pages say</th><th>Fix</th></tr>
+<tr><td><h3 id="ten-translations-still-recommend-man_made-torii"><a href="#ten-translations-still-recommend-man_made-torii">Ten translations still recommend man_made=torii</a></h3>It was deprecated when man_made=ceremonial_gate was approved in August 2025. Only the English and Japanese pages have the new tagging.</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Th:Tag:religion%3Dshinto">Th:Tag:religion=shinto</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Th%3ATag%3Areligion%3Dshinto&amp;action=edit">edit</a>)</span><br><code><span class="template">{{Tag|man_made|torii}}</span></code></div><div><a href="https://wiki.openstreetmap.org/wiki/Tag:religion%3Dshinto">Tag:religion=shinto</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Tag%3Areligion%3Dshinto&amp;action=edit">edit</a>)</span><br><code>* <span class="template">{{Tag|man_made|ceremonial_gate}}</span> + <span class="template">{{Tag|ceremonial_gate|torii}}</span></code></div><div><a href="https://wiki.openstreetmap.org/wiki/Tag:religion%3Dshinto">Tag:religion=shinto</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Tag%3Areligion%3Dshinto&amp;action=edit">edit</a>)</span><br><code>formerly <span class="template">{{Tag|man_made|torii}}</span></code></div></td><td>Replace it with {{Tag|man_made|ceremonial_gate}} + {{Tag|ceremonial_gate|torii}}.</td></tr>
+</table>
+</body>
+</html>
