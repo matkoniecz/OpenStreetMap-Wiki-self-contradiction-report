@@ -51,17 +51,18 @@ If that will not be sufficient - I will block them on wiki or unpublish these re
 <p>Mismatches with related OSM Wiki pages that have to be fixed on pages in this language: <strong>Thai</strong>.
 Found: <strong>1 critical</strong> and <strong>4 grave</strong> findings,
 and pages that do not say that their tag is deprecated: <strong>0</strong>.</p>
-<p>6,525 of 6,525 groups of pages were read, and mistakes can be missed while reading, so a page that is not listed is not confirmed as correct:
+<p>5,882 of 6,525 groups of pages were read in their current version, and mistakes can be missed while reading, so a page that is not listed is not confirmed as correct:
 see <a href="page_mismatches.html#what-was-and-was-not-checked">what was and was not checked</a>.
 Findings for all languages are in <a href="page_mismatches.html">the full report</a>.</p>
 
-<p class="small">Made from OSM Wiki dump (newest edit in unpacked pages: 2026-12-01 05:51:59 UTC), generated 2026-12-30 10:36.
+<p class="small">Made from OSM Wiki dump (newest edit in unpacked pages: 2027-01-01 05:11:34 UTC), generated 2027-01-01 20:18.
 Data may be outdated - check the live page before editing.</p>
 <ul>
 <li><a href="#summary-pages-to-fix">Summary: pages to fix</a> - 5</li>
 <li><a href="#critical-page-reverses-or-replaces-the-meaning">Critical: page reverses or replaces the meaning</a> - 1</li>
 <li><a href="#grave-pages-contradict-each-other">Grave: pages contradict each other</a> - 3</li>
 <li><a href="#grave-page-recommends-a-deprecated-tag">Grave: page recommends a deprecated tag</a> - 1</li>
+<li><a href="#already-fixed">Already fixed</a></li>
 </ul>
 <h2 id="summary-pages-to-fix"><a href="#summary-pages-to-fix">Summary: pages to fix</a></h2>
 <table>
@@ -92,5 +93,8 @@ Data may be outdated - check the live page before editing.</p>
 <tr><th>Problem</th><th>What the pages say</th><th>Fix</th></tr>
 <tr><td><h3 id="ten-translations-still-recommend-man_made-torii"><a href="#ten-translations-still-recommend-man_made-torii">Ten translations still recommend man_made=torii</a></h3>It was deprecated when man_made=ceremonial_gate was approved in August 2025. Only the English and Japanese pages have the new tagging.</td><td><div><a href="https://wiki.openstreetmap.org/wiki/Th:Tag:religion%3Dshinto">Th:Tag:religion=shinto</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Th%3ATag%3Areligion%3Dshinto&amp;action=edit">edit</a>)</span><br><code><span class="template">{{Tag|man_made|torii}}</span></code></div><div><a href="https://wiki.openstreetmap.org/wiki/Tag:religion%3Dshinto">Tag:religion=shinto</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Tag%3Areligion%3Dshinto&amp;action=edit">edit</a>)</span><br><code>* <span class="template">{{Tag|man_made|ceremonial_gate}}</span> + <span class="template">{{Tag|ceremonial_gate|torii}}</span></code></div><div><a href="https://wiki.openstreetmap.org/wiki/Tag:religion%3Dshinto">Tag:religion=shinto</a> <span class="small">(<a href="https://wiki.openstreetmap.org/w/index.php?title=Tag%3Areligion%3Dshinto&amp;action=edit">edit</a>)</span><br><code>formerly <span class="template">{{Tag|man_made|torii}}</span></code></div></td><td>Replace it with {{Tag|man_made|ceremonial_gate}} + {{Tag|ceremonial_gate|torii}}.</td></tr>
 </table>
+<h2 id="already-fixed"><a href="#already-fixed">Already fixed</a></h2>
+<p>Fixed findings, not listed above: <strong>0</strong>.
+Last check: 2027-01-01.</p>
 </body>
 </html>
